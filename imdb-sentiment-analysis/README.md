@@ -1,7 +1,7 @@
 # IMDb Movie Review Sentiment Analysis
 
 ## Overview
-This exercise focuses on applied Natural Language Processing (NLP) and predictive modeling to classify IMDb movie reviews as either positive or negative sentiment. It demonstrates the end-to-end process of cleaning text data, extracting features, and evaluating multiple machine learning algorithms.
+This project focuses on applied Natural Language Processing (NLP) and predictive modeling to classify IMDb movie reviews as either positive or negative sentiment. It demonstrates the end-to-end process of cleaning text data, extracting features, and evaluating multiple machine learning algorithms.
 
 ## Key Skills & Technologies Demonstrated
 * **Python Libraries:** `pandas`, `scikit-learn`, `nltk`

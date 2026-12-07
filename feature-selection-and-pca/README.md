@@ -18,7 +18,7 @@ This section predicts house prices by comparing four modeling approaches:
 3. A model using PCA with proper feature scaling.
 4. A model using only high-variance features after Min-Max scaling.
 
-**Key Takeaway:** The exercise highlights that process without preparation produces nonsense. PCA is highly sensitive to the scale of the features; applying scaling before PCA turned it from a failing model into a highly effective dimensionality reduction tool.
+**Key Takeaway:** The project highlights that process without preparation produces nonsense. PCA is highly sensitive to the scale of the features; applying scaling before PCA turned it from a failing model into a highly effective dimensionality reduction tool.
 
 ## Part 2: Mushroom Classification (Decision Trees & χ²)
 This section builds a classifier to predict whether a mushroom is edible or poisonous based entirely on categorical features. It demonstrates the use of a Chi-Squared (χ²) feature selector to aggressively reduce the feature space, proving that the model can maintain accuracy using only 5 of the original 95 features by isolating the most statistically significant predictors.
