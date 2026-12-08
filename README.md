@@ -1,6 +1,6 @@
-# Data Science Coursework & Exercises
+# Applied ML Notebooks
 
-Welcome to my academic portfolio. This repository contains practical exercises from my MS in Data Science & AI program. The work here focuses primarily on Python programming, machine learning algorithms, and predictive modeling.
+Hands-on notebooks covering NLP, dimensionality reduction, and model tuning, from my MS in Data Science & AI. Each one is a self-contained project in Python, from raw data to a model you can actually compare.
 
 ## Table of Contents
 
